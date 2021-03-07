@@ -112,7 +112,7 @@ Reads the next byte received over serial.
 
 The next byte as a number, or `-1` if no bytes are available.
 
-### `readChar()`
+## `readChar()`
 
 Reads the next byte received over serial as a character.
 
