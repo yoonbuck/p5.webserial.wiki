@@ -167,7 +167,7 @@ Reads the entire buffer as a string.
 
 The full contents of the serial receive buffer.
 
-### `readStringUntil(stringToFind, returnAllIfNotFound?)`
+## `readStringUntil(stringToFind, returnAllIfNotFound?)`
 
 Reads the buffer as a string until a certain string is found.
 
